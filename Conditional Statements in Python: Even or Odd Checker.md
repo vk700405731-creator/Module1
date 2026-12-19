@@ -12,7 +12,19 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```python
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+    
+```
+
 
 ## Output
+<img width="292" height="145" alt="image" src="https://github.com/user-attachments/assets/69339f26-336b-4c58-bce2-ca8fae64cdc0" />
 
 ## Result
+ write a Python program to check whether the given number is even or odd using if...else statements.
